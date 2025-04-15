@@ -25,7 +25,7 @@
 
 - CRA(Create React App)
     - Webpack 기반이라 빌드 및 HMR 속도가 느림
-    - [[공식적으로 deprecated](https://react.dev/blog/2025/02/14/sunsetting-create-react-app)](https://react.dev/blog/2025/02/14/sunsetting-create-react-app) 되어 점차 사용하지 않는 것이 바람직함
+    - 공식적으로 deprecated 되어 점차 사용하지 않는 것이 바람직함
 - Parcel
     - 설정이 간단한 장점이 있지만, 캐시로 인한 HMR 지연 이슈로 인해 안정성이 떨어짐
     - Vite가 더 넒은 커뮤니티를 가져, 장기적인 관점에서 유지보수에 강점을 가짐
